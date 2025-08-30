@@ -1,0 +1,1 @@
+<h2>Welcome <%= user.username %></h2><p>Contracts:</p><ul><% contracts.forEach(c=>{ %><li><%= c.type %> - <%= c.party %> - <%= c.amount %></li><% }) %></ul><p>Payments:</p><ul><% payments.forEach(p=>{ %><li><%= p.ref %> - <%= p.amount %></li><% }) %></ul>
